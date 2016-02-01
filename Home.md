@@ -4,6 +4,7 @@ Welcome to the polyball wiki!
 
 - [Prediction and reconciliation demo and discussion.](http://www.gabrielgambetta.com/fpm_live.html)
 - [Source engine multiplayer sync](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking)
+- [Networked physics under 3 different network models](http://gafferongames.com/networked-physics/introduction-to-networked-physics/)
 
 ### Multiplayer Architecture Glossary:
 
